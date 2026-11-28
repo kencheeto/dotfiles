@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Bash(mailsearch search:*)",
+      "Bash(mailsearch show:*)",
+      "Bash(mailsearch stats)",
+      "mcp__mailsearch__search_email",
+      "mcp__mailsearch__get_email",
+      "mcp__mailsearch__email_thread",
+      "mcp__mailsearch__find_contact"
+    ],
+    "defaultMode": "auto"
+  },
+  "enabledPlugins": {
+    "swift-lsp@claude-plugins-official": true
+  },
+  "sandbox": {
+    "enabled": true
+  },
+  "alwaysThinkingEnabled": true,
+  "tui": "fullscreen",
+  "skipWorkflowUsageWarning": true,
+  "remoteControlAtStartup": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": false
+}

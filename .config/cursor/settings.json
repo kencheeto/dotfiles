@@ -1,0 +1,7 @@
+{
+    "window.commandCenter": true,
+    "editor.fontSize": 18,
+    "editor.tabSize": 2,
+    "cursor.general.enableShadowWorkspace": true,
+    "editor.inlineSuggest.suppressSuggestions": true
+}
