@@ -1,6 +1,6 @@
 [user]
   name = Kenshiro Nakagawa
-  email = kenshiro.nakagawa@samsara.com
+  email = kencheeto@users.noreply.github.com
 [merge]
   tool = opendiff
 [color]
@@ -27,7 +27,7 @@
 [push]
   default = simple
 [core]
-  excludesfile = /Users/kencheeto/.gitignore
+  excludesfile = ~/.gitignore
 [credential]
   helper = osxkeychain
 [filter "lfs"]
