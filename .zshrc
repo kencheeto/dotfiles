@@ -21,7 +21,9 @@ alias pnb=push_new_branch
 # misc
 export EDITOR='vim'
 alias ll='ls -alGF'
+export PATH=/usr/local/bin:$PATH
 
 # homebrew
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+export PATH="$HOME/.local/bin:$PATH"
